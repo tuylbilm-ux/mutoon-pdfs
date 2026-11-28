@@ -1,0 +1,42 @@
+[
+  {
+    "id": "l1_1",
+    "title": "0101Athkaar",
+    "fileName": "0101Athkaar.pdf",
+    "level": 1,
+    "relPath": "levels/level_1/0101Athkaar.pdf",
+    "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_1/0101Athkaar.pdf"
+  },
+  {
+    "id": "l2_1",
+    "title": "0200Mutoon",
+    "fileName": "0200Mutoon.pdf",
+    "level": 2,
+    "relPath": "levels/level_2/0200Mutoon.pdf",
+    "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_2/0200Mutoon.pdf"
+  },
+  {
+    "id": "l3_1",
+    "title": "0300Mutoon",
+    "fileName": "0300Mutoon.pdf",
+    "level": 3,
+    "relPath": "levels/level_3/0300Mutoon.pdf",
+    "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_3/0300Mutoon.pdf"
+  },
+  {
+    "id": "l4_1",
+    "title": "0400Mutoon",
+    "fileName": "0400Mutoon.pdf",
+    "level": 4,
+    "relPath": "levels/level_4/0400Mutoon.pdf",
+    "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_4/0400Mutoon.pdf"
+  },
+  {
+    "id": "l5_1",
+    "title": "0500Mutoon",
+    "fileName": "0500Mutoon.pdf",
+    "level": 5,
+    "relPath": "levels/level_5/0500Mutoon.pdf",
+    "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_5/0500Mutoon.pdf"
+  }
+]
