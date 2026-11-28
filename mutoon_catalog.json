@@ -1,10 +1,19 @@
 [
   {
+    "id": "l1_1",
+    "title": "الأذكار والآداب",
+    "fileName": "level_1_matn_01.txt",
+    "level": 1,
+    "pageCount": 3,
+    "relPath": "levels/level_1/level_1_matn_01.txt",
+    "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_1/level_1_matn_01.txt"
+  },
+  {
     "id": "l2_1",
     "title": "نواقض الإسلام",
     "fileName": "level_2_matn_01.txt",
     "level": 2,
-    "pageCount": 1,
+    "pageCount": 2,
     "relPath": "levels/level_2/level_2_matn_01.txt",
     "downloadUrl": "https://raw.githubusercontent.com/tuylbilm-ux/mutoon-pdfs/main/levels/level_2/level_2_matn_01.txt"
   },
